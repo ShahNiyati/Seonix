@@ -1,0 +1,41 @@
+```
+└── 📁seonix-backend
+    └── 📁config
+        ├── constants.js
+        ├── database.js
+    └── 📁controllers
+        ├── auth.controller.js
+        ├── exam.controller.js
+        ├── proctoring.controller.js
+        ├── question.controller.js
+        ├── result.controller.js
+        ├── session.controller.js
+    └── 📁middleware
+        ├── auth.middleware.js
+        ├── errorHandler.middleware.js
+        ├── roleCheck.middleware.js
+        ├── validation.middleware.js
+    └── 📁models
+        ├── Exam.model.js
+        ├── ExamSession.model.js
+        ├── ProctoringLog.model.js
+        ├── Question.model.js
+        ├── Result.model.js
+        ├── User.model.js
+    └── 📁routes
+        ├── auth.routes.js
+        ├── exam.routes.js
+        ├── proctoring.routes.js
+        ├── question.routes.js
+        ├── result.routes.js
+        ├── session.routes.js
+    └── 📁utils
+        ├── examCleanup.js
+        ├── generateToken.js
+        ├── helpers.js
+        ├── validators.js
+    ├── .env
+    ├── package-lock.json
+    ├── package.json
+    └── server.js
+```
